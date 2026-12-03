@@ -52,6 +52,9 @@ export const metadata: Metadata = {
     shortcut: ['/favicon.ico'],
     apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
   },
+  other: {
+    'google-site-verification': 'MLD_Dzd4z41PbWWqgKDBDorh525uecKaGZD21FGSoCeR',
+  },
 };
 
 export const viewport: Viewport = {
