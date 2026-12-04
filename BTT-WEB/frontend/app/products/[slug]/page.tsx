@@ -42,7 +42,7 @@ export async function generateMetadata({
   const title = product.seoTitle || `${product.name}`;
   const description =
     product.seoDescription || product.shortDescription || `A BlackTuf Technologies product.`;
-  const image = product.bannerImage || product.logo || '/og-image.png';
+  const image = product.bannerImage || product.logo || '/logo.jpg';
 
   return createMetadata({
     title,

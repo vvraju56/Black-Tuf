@@ -13,20 +13,10 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ['business', 'productivity', 'developer'],
     icons: [
       {
-        src: '/icon.svg',
+        src: '/logo.jpg',
         sizes: 'any',
-        type: 'image/svg+xml',
+        type: 'image/jpeg',
         purpose: 'any',
-      },
-      {
-        src: '/apple-icon.png',
-        sizes: '180x180',
-        type: 'image/png',
-      },
-      {
-        src: '/favicon.ico',
-        sizes: '32x32',
-        type: 'image/x-icon',
       },
     ],
   };

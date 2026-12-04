@@ -3,41 +3,13 @@ import { cn } from '@/lib/utils';
 
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 44 44"
-      role="img"
-      aria-label="BlackTuf mark"
-      className={cn('h-9 w-9', className)}
-    >
-      <defs>
-        <linearGradient id="btt-mark-stroke" x1="0" y1="0" x2="44" y2="44">
-          <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.9" />
-          <stop offset="55%" stopColor="#3b82f6" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#ffffff" stopOpacity="0.18" />
-        </linearGradient>
-        <linearGradient id="btt-mark-fill" x1="12" y1="10" x2="32" y2="34">
-          <stop offset="0%" stopColor="#ffe4fb" />
-          <stop offset="55%" stopColor="#3b82f6" />
-          <stop offset="100%" stopColor="#b92ea5" />
-        </linearGradient>
-      </defs>
-      <rect
-        x="1"
-        y="1"
-        width="42"
-        height="42"
-        rx="12"
-        fill="#0a0a0f"
-        stroke="url(#btt-mark-stroke)"
-        strokeWidth="1.2"
-      />
-      <path
-        d="M12.5 11.5h19v5.2H25.3V33h-5.9V16.7H12.5z"
-        fill="url(#btt-mark-fill)"
-      />
-      <path d="M31.2 11.5 35 15.3l-3.8 3.8v-7.6Z" fill="#3b82f6" opacity="0.55" />
-      <circle cx="31.4" cy="31.6" r="2.1" fill="#3b82f6" />
-    </svg>
+    <img
+      src="/logo.jpg"
+      alt="BlackTuf Technologies"
+      className={cn('h-9 w-9 rounded-xl object-cover', className)}
+      width={36}
+      height={36}
+    />
   );
 }
 

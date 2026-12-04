@@ -28,7 +28,7 @@ export function createMetadata({
   title,
   description = SITE_DESCRIPTION,
   path = '/',
-  image = '/og-image.png',
+  image = '/logo.jpg',
   type = 'website',
   noIndex = false,
   absoluteTitle = false,
@@ -88,7 +88,7 @@ export function organizationJsonLd(settings?: SiteSettings) {
     name: settings?.companyName || SITE_NAME,
     alternateName: settings?.brandName || 'BlackTuf',
     url: SITE_URL,
-    logo: absoluteUrl('/apple-icon.png'),
+    logo: absoluteUrl('/logo.jpg'),
     description: settings?.description || SITE_DESCRIPTION,
     ...(sameAs.length ? { sameAs } : {}),
   };

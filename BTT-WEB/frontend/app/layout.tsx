@@ -40,12 +40,9 @@ export const metadata: Metadata = {
   category: 'technology',
   formatDetection: { email: false, address: false, telephone: false },
   icons: {
-    icon: [
-      { url: '/favicon.ico', sizes: '32x32', type: 'image/x-icon' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
-    shortcut: ['/favicon.ico'],
-    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+    icon: [{ url: '/logo.jpg', type: 'image/jpeg' }],
+    shortcut: ['/logo.jpg'],
+    apple: [{ url: '/logo.jpg', sizes: '180x180', type: 'image/jpeg' }],
   },
   other: {
     'google-site-verification': 'MLD_Dzd4z41PbWWqgKDBDorh525uecKaGZD21FGSoCeR',
