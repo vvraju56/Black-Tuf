@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://blacktuf.com/sitemap.xml
