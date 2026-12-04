@@ -13,7 +13,8 @@ import {
 import { DocsSearch } from '@/components/docs/DocsSearch';
 import { JsonLd } from '@/components/ui/JsonLd';
 import { DOC_PAGES, getDocPage } from '@/lib/docs';
-import { breadcrumbJsonLd, createMetadata } from '@/lib/seo';
+import { SITE_URL } from '@/lib/site';
+import { absoluteUrl, breadcrumbJsonLd, createMetadata } from '@/lib/seo';
 
 export function generateStaticParams() {
   return DOC_PAGES.map((page) => ({ slug: page.slug }));
@@ -69,11 +70,11 @@ export default async function DocPage({ params }: { params: Promise<{ slug: stri
             headline: page.title,
             description: page.description,
             articleSection: page.group,
-            url: `https://blacktuf.com/docs/${page.slug}`,
+            url: absoluteUrl(`/docs/${page.slug}`),
             publisher: {
               '@type': 'Organization',
               name: 'BlackTuf Technologies',
-              url: 'https://blacktuf.com',
+              url: SITE_URL,
             },
           },
         ]}

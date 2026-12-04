@@ -6,7 +6,7 @@ import { DocsBreadcrumb, DocsSidebar, docGroups } from '@/components/docs/DocsCh
 import { JsonLd } from '@/components/ui/JsonLd';
 import { PageHero } from '@/components/ui/PageHero';
 import { DOC_PAGES } from '@/lib/docs';
-import { breadcrumbJsonLd, createMetadata } from '@/lib/seo';
+import { absoluteUrl, breadcrumbJsonLd, createMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createMetadata({
   title: 'Documentation',
@@ -45,12 +45,12 @@ export default function DocsPage() {
             name: 'BlackTuf Documentation',
             description:
               'Documentation for the BlackTuf Technologies product hub and public API.',
-            url: 'https://blacktuf.com/docs',
+            url: absoluteUrl('/docs'),
             hasPart: DOC_PAGES.map((page) => ({
               '@type': 'TechArticle',
               headline: page.title,
               description: page.description,
-              url: `https://blacktuf.com/docs/${page.slug}`,
+              url: absoluteUrl(`/docs/${page.slug}`),
             })),
           },
         ]}

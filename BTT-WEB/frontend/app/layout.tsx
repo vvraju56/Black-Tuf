@@ -34,12 +34,7 @@ export const metadata: Metadata = {
     path: '/',
     absoluteTitle: true,
   }),
-  title: {
-    default: 'BlackTuf Technologies — Software, Products & Technology',
-    template: '%s — BlackTuf Technologies',
-  },
   applicationName: SITE_NAME,
-  authors: [{ name: 'BlackTuf Technologies' }],
   creator: 'BlackTuf Technologies',
   publisher: 'BlackTuf Technologies',
   category: 'technology',

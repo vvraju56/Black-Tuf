@@ -2,6 +2,11 @@ import type { Metadata } from 'next';
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from './site';
 import type { Product, SiteSettings } from './types';
 
+interface Author {
+  name: string;
+  url?: string;
+}
+
 interface SeoInput {
   title: string;
   description?: string;
@@ -11,6 +16,7 @@ interface SeoInput {
   noIndex?: boolean;
   absoluteTitle?: boolean;
   keywords?: string[];
+  authors?: Author[];
 }
 
 export function absoluteUrl(path = '/') {
@@ -27,6 +33,7 @@ export function createMetadata({
   noIndex = false,
   absoluteTitle = false,
   keywords,
+  authors,
 }: SeoInput): Metadata {
   const url = absoluteUrl(path);
   const imageUrl = image.startsWith('http') ? image : absoluteUrl(image);
@@ -35,6 +42,7 @@ export function createMetadata({
     title: absoluteTitle ? { absolute: title } : title,
     description,
     keywords,
+    authors: authors ?? [{ name: 'BlackTuf Technologies', url: SITE_URL }],
     alternates: { canonical: url },
     openGraph: {
       type,
@@ -48,6 +56,7 @@ export function createMetadata({
       card: 'summary_large_image',
       title,
       description,
+      creator: '@blacktuftech',
       images: [imageUrl],
     },
     robots: noIndex
